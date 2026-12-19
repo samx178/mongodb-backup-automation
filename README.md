@@ -8,7 +8,7 @@ reliable backups and recovery for multiple projects.
 - Automate MongoDB database backups.
 - Compress backup files to reduce storage consumption.
 - Maintain configurable local backup retention.
-- Store independent backup copies in AWS S3.
+- Store independent backup copies in AWS S3 and other storage.
 - Send email notifications for backup success and failure.
 - Verify backups before relying on them.
 - Provide safe database restoration procedures.
